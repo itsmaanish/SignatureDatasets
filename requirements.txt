@@ -1,0 +1,22 @@
+# Core
+numpy
+pillow
+scipy
+scikit-image
+opencv-python
+six
+
+# Similarity / indexing
+faiss-cpu
+
+# ML runtime
+# For CPU-only environments:
+tensorflow
+# For GPU use on a CUDA/NVIDIA machine, install the appropriate TensorFlow GPU build per platform docs
+# (e.g., pip install tensorflow==<compatible> and install CUDA/cuDNN as required),
+# or manage via conda. This requirements file keeps TF unpinned to avoid conflicts.
+
+# Reporting (Excel output)
+pandas
+openpyxl
+
